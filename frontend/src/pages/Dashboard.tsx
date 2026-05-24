@@ -24,7 +24,7 @@ function Dashboard() {
             RBAC System
           </h1>
 
-          <p className="text-sm text-gray-300">
+          <p className="text-sm text-gray-200">
             Role Based Authentication Dashboard
           </p>
 
@@ -32,7 +32,7 @@ function Dashboard() {
 
         <button
           onClick={logout}
-          className="bg-white text-black px-4 py-2 rounded"
+          className="bg-white text-black px-4 py-2 rounded font-semibold"
         >
           Logout
         </button>
@@ -47,13 +47,13 @@ function Dashboard() {
 
         <div className="bg-white rounded-xl shadow p-6 mb-8">
 
-          <h2 className="text-3xl font-bold mb-3">
+          <h2 className="text-3xl font-bold mb-3 text-black">
             Welcome 👋
           </h2>
 
-          <p className="text-gray-600">
+          <p className="text-gray-800 text-lg">
             Logged in as:
-            <span className="font-bold ml-2">
+            <span className="font-bold ml-2 text-blue-700">
               {role}
             </span>
           </p>
@@ -66,11 +66,11 @@ function Dashboard() {
 
           <div className="bg-white p-6 rounded-xl shadow">
 
-            <h3 className="text-xl font-bold mb-2">
+            <h3 className="text-xl font-bold mb-2 text-black">
               Authentication
             </h3>
 
-            <p className="text-green-600">
+            <p className="text-green-700 font-semibold">
               JWT Verified
             </p>
 
@@ -78,11 +78,11 @@ function Dashboard() {
 
           <div className="bg-white p-6 rounded-xl shadow">
 
-            <h3 className="text-xl font-bold mb-2">
+            <h3 className="text-xl font-bold mb-2 text-black">
               Authorization
             </h3>
 
-            <p className="text-blue-600">
+            <p className="text-blue-700 font-semibold">
               RBAC Enabled
             </p>
 
@@ -90,11 +90,11 @@ function Dashboard() {
 
           <div className="bg-white p-6 rounded-xl shadow">
 
-            <h3 className="text-xl font-bold mb-2">
+            <h3 className="text-xl font-bold mb-2 text-black">
               Status
             </h3>
 
-            <p className="text-purple-600">
+            <p className="text-purple-700 font-semibold">
               Active Session
             </p>
 
@@ -108,11 +108,11 @@ function Dashboard() {
 
           <div className="bg-white rounded-xl shadow p-6 border-l-8 border-green-500">
 
-            <h2 className="text-2xl font-bold mb-4 text-green-600">
+            <h2 className="text-2xl font-bold mb-4 text-green-700">
               USER Dashboard
             </h2>
 
-            <ul className="space-y-3">
+            <ul className="space-y-3 text-gray-800 text-lg">
 
               <li>
                 ✅ Access to User Content
@@ -140,11 +140,11 @@ function Dashboard() {
 
           <div className="bg-white rounded-xl shadow p-6 border-l-8 border-red-500">
 
-            <h2 className="text-2xl font-bold mb-4 text-red-600">
+            <h2 className="text-2xl font-bold mb-4 text-red-700">
               ADMIN Dashboard
             </h2>
 
-            <ul className="space-y-3">
+            <ul className="space-y-3 text-gray-800 text-lg">
 
               <li>
                 ✅ Admin Access Granted
