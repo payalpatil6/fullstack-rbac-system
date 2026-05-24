@@ -163,7 +163,41 @@ CREATE DATABASE auth_system;
 
 # Screenshots
 
-Add project screenshots here.
+# Screenshots
+
+## Login Page
+
+![Login](screenshots/login.png)
+
+---
+
+## Register Page
+
+![Register](screenshots/register.png)
+
+---
+
+## USER Dashboard
+
+![User Dashboard](screenshots/user-dashboard.png)
+
+---
+
+## ADMIN Dashboard
+
+![Admin Dashboard](screenshots/admin-dashboard.png)
+
+---
+
+## Swagger UI
+
+![Swagger](screenshots/swagger.png)
+
+---
+
+## Database Table
+
+![Database](screenshots/database.png)
 
 ---
 
